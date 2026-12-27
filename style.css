@@ -361,7 +361,7 @@ nav ul li a:hover{
 
     header{
         position: static;
-        padding: 0 5%;
+        padding: 14px 5% 20px;
     }
 
     nav{
@@ -370,18 +370,25 @@ nav ul li a:hover{
 
     nav ul{
         text-align: center;
+        margin-bottom: 14px;
     }
 
     nav ul li{
-        margin: 8px 0;
+        margin: 7px 0;
     }
 
     nav ul li a{
-        padding: 8px 10px;
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    .contact-btn{
+        font-size: 13px;
+        margin-right: 12px;
     }
 
     .btn{
-        padding: 14px 20px;
+        padding: 14px 18px;
     }
 
     .welcome{
