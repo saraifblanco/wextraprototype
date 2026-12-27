@@ -359,7 +359,7 @@ nav ul li a:hover{
         scroll-padding-top: 0;
     }
 
-    header{
+        header{
         position: static;
         padding: 14px 5% 20px;
     }
@@ -377,9 +377,13 @@ nav ul li a:hover{
         margin: 7px 0;
     }
 
+    nav ul li:nth-child(3){
+        display: none;
+    }
+
     nav ul li a{
-        font-size: 14px;
-        padding: 8px 12px;
+        font-size: 13px;
+        padding: 8px 9px;
     }
 
     .contact-btn{
